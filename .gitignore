@@ -1,0 +1,15 @@
+# Ignore the Python virtual environment (massive)
+venv/
+env/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore massive training data and checkpoints
+data/
+*.pt
+*.json
+
+# Ignore the visualizer exe
+rlviser.exe
